@@ -1,6 +1,6 @@
 # The Typical Random Game Has Fewer Nash Equilibria Than the Average
 
-Tohid Atashbar. Version v1.0, 12 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version v1.1, 12 December 2026. Not yet peer reviewed.
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.25111642 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25111643 .
 
@@ -67,7 +67,7 @@ Cramer's theorem, Gaussian concentration, convex analysis) are named where they 
   (`sc_cert.py`). The certificates rely on the correctness of Arb's integrator.
 - Rerun for this version on a second machine, with the same certified results: `beta_lower.py`, `beta_cert.py`,
   `cert.py`, `cert_check.py`, `pair_values.py`, `sc_lower.py`, `sc_cert.py`, `certcond.py`, `certcond_v2.py`,
-  `certcond_tight.py`. `certcond_sharp.py` (s_c <= 0.279088): a single-process rerun on the second machine reproduced the rates, the tau-tail value and the planning stage of the original log; its strip stage had not ended when this version was made, so the bound rests on the original run on four cores.
+  `certcond_tight.py`. `certcond_sharp.py` (s_c <= 0.279088): it was rerun in full on the second machine in a single process and certified the same bound with the same 693 cells, 2113 (strip, multiplier) pairs, 312471 boxes and worst cell as the original log (about 10155 seconds; output `outputs/certcond_sharp_serial.txt`).
 - Numerical and not certified: the value of beta_2 beyond the certified lower bound and its equality with it (a
   conjecture); beta_2 <= 0.57157802 (`beta2_upper.py`, computed in the original run, not checked independently, not
   rerun); s_c = 0.2790861353 inside the certified interval; the replica prediction 0.2772491158 and the related

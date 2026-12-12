@@ -52,7 +52,7 @@ multiplier per rectangle and dyadic slopes (Lemma 28(f)). The log is written nex
 (`certcond_sharp.log`). With worker processes the program uses the 'fork' start method, which exists on Linux and
 macOS; where it is not available (Windows), or with SERIAL=1, it evaluates the same tasks one after the other in one
 process, with the same cells, strips, multipliers and ball arithmetic. The log of the author's original run is
-`outputs/certcond_sharp_original.log`. `certcond_sharp.py` (s_c <= 0.279088): a single-process rerun on the second machine reproduced the rates, the tau-tail value and the planning stage of the original log; its strip stage had not ended when this version was made, so the bound rests on the original run on four cores.
+`outputs/certcond_sharp_original.log`. `certcond_sharp.py` (s_c <= 0.279088): it was rerun in full on the second machine in a single process and certified the same bound with the same 693 cells, 2113 (strip, multiplier) pairs, 312471 boxes and worst cell as the original log (about 10155 seconds; output `outputs/certcond_sharp_serial.txt`).
 
 `certlib.py` is a module, not a program: rigorous quadrature with proved tail bounds, Phi and log Phi enclosures,
 and the comparison `certainly_le`, shared by `certcond_sharp.py` and `certcond_tight.py`.

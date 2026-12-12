@@ -21,7 +21,7 @@
 \title{The Typical Random Game Has Fewer Nash Equilibria Than the Average}
 \author{Tohid Atashbar\thanks{The views expressed in this paper are those of the author and do not necessarily
 represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version v1.0, 12 December 2026}
+\date{Version v1.1, 12 December 2026}
 \emergencystretch=3em
 \makeatletter
 \renewcommand{\@fnsymbol}[1]{\ensuremath{\ifcase#1\or *\or \dagger\or \ddagger\else\@ctrerr\fi}}
@@ -220,7 +220,7 @@ Theorem~\ref{thm:A} does not use it.
 $N_n\ge e^{cn}$ with high probability; what we prove is a stretched-exponential lower bound, $\log N_n\ge(1-\varepsilon)n^\iota\log(\pi(1-\iota)\log n)$ with high probability for every $\iota<\frac12$ (Corollary~\ref{cor:polylog} and Theorem~\ref{thm:G}). The replica-symmetric computation (Section~\ref{sec:replica}) predicts
 $\beta^*=0.2772491$, below the conditional rate $s_c=0.27909$; $\beta^*$ is heuristic, and if it is right, conditioning on the qualities accounts for about 58\% of the gap $\beta-\beta^*$.
 
-\paragraph{Status of this version.} This is version v1.0. Two further computations are reported at the end of
+\paragraph{Status of this version.} This is version v1.1. It differs from version v1.0 only in the report on the certificate \texttt{certcond\_sharp.py}, which has now been rerun in full on a second machine with the same result (Section~\ref{sec:how} and Appendix~\ref{app:cert}); no statement, proof or constant changed. Two further computations are reported at the end of
 Section~\ref{sec:discussion} but are not part of the results; updates will be posted at
 \url{https://github.com/tatashbar/typical-random-game-fewer-nash-equilibria}.
 
@@ -2289,7 +2289,7 @@ now described by the program that prints the values it comes from; software vers
 programs and of the data were updated. For this version the programs \texttt{beta\_lower.py}, \texttt{beta\_cert.py},
 \texttt{cert.py}, \texttt{cert\_check.py}, \texttt{pair\_values.py}, \texttt{sc\_lower.py}, \texttt{sc\_cert.py},
 \texttt{certcond.py}, \texttt{certcond\_v2.py} and \texttt{certcond\_tight.py} (the fallback $s_c\le0.2797$) were rerun on a
-second machine and reproduced their certified values. For the certificate \texttt{certcond\_sharp.py} ($s_c\le0.279088$, Lemma~\ref{lem:certcond}): a single-process rerun on the second machine reproduced the rates, the $\tau$-tail value and the planning stage of the original log; its strip stage had not ended when this version was made, and the bound rests on the original run on four cores.
+second machine and reproduced their certified values. For the certificate \texttt{certcond\_sharp.py} ($s_c\le0.279088$, Lemma~\ref{lem:certcond}): it was rerun in full on the second machine in a single process, with the same cells and the same arithmetic, and certified the same bound (this rerun ended after version~v1.0 was made, which reported only its first stage).
 
 \textbf{Programs:} The programs are written in Python~3 (the enumerator in C) and are at
 \url{https://github.com/tatashbar/typical-random-game-fewer-nash-equilibria}, in the folder \texttt{code}; the raw
@@ -2407,7 +2407,7 @@ the enclosure $[0.27908785\pm2.51\cdot10^{-9}]$, below $0.2790879$. The original
 $4$ cores with $64$-bit balls; its log is saved as \texttt{code/outputs/certcond\_sharp\_original.log}. With several worker
 processes the program uses the \texttt{fork} start method, which exists on Linux and macOS; where it is not available, or with
 the option \texttt{SERIAL=1}, the program evaluates the same tasks one after the other in a single process, with the same cells,
-strips, multipliers and ball arithmetic. A single-process rerun on a second machine reproduced the rates, the $\tau$-tail value and the planning of the original log ($693$ cells, $47$ bisections, $44$ $r$-rates, $2\,113$ (strip, multiplier) pairs); its strip stage had not ended when this version was made, so the bound rests on the original run.
+strips, multipliers and ball arithmetic. For this version the program was rerun in full on a second machine in a single process; it certified the same bound $s_c\le0.279088$ with the same $693$ cells, $2\,113$ (strip, multiplier) pairs, $312\,471$ boxes and worst rectangle as the original log, in about $10\,155$ seconds (\texttt{code/outputs/certcond\_sharp\_serial.txt}).
 \item \texttt{certcond\_tight.py}: the simpler fallback described after Lemma~\ref{lem:certcond}, with the multiplier fixed at
 $\lambda=c(\sigma)$, a $29\times15$ grid of cells and $44$ strips: $s_c\le0.2797$ ($435$ cells, worst cell $0.27956$, $4\,290$ strip
 boxes; $72$ seconds in the original run and about $370$ seconds in a single process here). It already gives $N_n\le e^{-0.0019n}\E N_n$ with probability $1-e^{-cn}$. With $\lambda$ fixed, targets $0.2793$ to $0.2795$ fail even with twice as many
