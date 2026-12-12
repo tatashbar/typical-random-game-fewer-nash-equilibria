@@ -1,0 +1,6 @@
+alpha=0.3275 4G=0.5626444258 | x=a^2 no tilt: excess 1.683e-03 (rho=0.2085) | x=a^2 opt: excess 1.809e-03 (rho=0.2136) | x free: excess 8.934e-03 at x/a=0.4006 (a=0.3275, rho=0.2838), excess/(4G)=1.59e-02
+alpha=0.3000 4G=0.5620736547 | x=a^2 no tilt: excess 7.009e-04 (rho=0.1910) | x=a^2 opt: excess 7.666e-04 (rho=0.1937) | x free: excess 6.247e-03 at x/a=0.3667 (a=0.3000, rho=0.2556), excess/(4G)=1.11e-02
+alpha=0.2000 4G=0.4979623226 | x=a^2 no tilt: excess -4.812e-04 (rho=0.1273) | x=a^2 opt: excess -4.683e-04 (rho=0.1258) | x free: excess 1.183e-03 at x/a=0.2414 (a=0.2000, rho=0.1602), excess/(4G)=2.38e-03
+alpha=0.1000 4G=0.3282026785 | x=a^2 no tilt: excess -1.511e-04 (rho=0.0637) | x=a^2 opt: excess -1.481e-04 (rho=0.0624) | x free: excess 6.589e-05 at x/a=0.1161 (a=0.1000, rho=0.0746), excess/(4G)=2.01e-04
+alpha=0.0500 4G=0.1938668806 | x=a^2 no tilt: excess -2.256e-05 (rho=0.0318) | x=a^2 opt: excess -2.228e-05 (rho=0.0314) | x free: excess 3.591e-06 at x/a=0.0556 (a=0.0500, rho=0.0355), excess/(4G)=1.85e-05
+alpha=0.0200 4G=0.0897060473 | x=a^2 no tilt: excess -1.283e-06 (rho=0.0127) | x=a^2 opt: excess -1.278e-06 (rho=0.0127) | x free: excess 7.916e-08 at x/a=0.0212 (a=0.0200, rho=0.0135), excess/(4G)=8.82e-07

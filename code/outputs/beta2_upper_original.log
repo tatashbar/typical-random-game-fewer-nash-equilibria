@@ -1,0 +1,59 @@
+=== Run 1: python3 -B beta2_upper.py   (default arguments; target 0.5715781) ===
+beta2_upper.py  TARGET = 0.5715781  args = {'TARGET': '0.5715781', 'PREC': '80', 'NPROC': '4', 'TOL': '1e-8', 'TOL0': '1e-6', 'SW0': '256', 'LOG': 'beta2_upper.log', 'SW': '4096', 'RE': '8192', 'RA': '32', 'MINW': '5e-7', 'MAXROUNDS': '200', 'TIMELIM': '7000', 'ONLY': ''}
+python 3.13.18, python-flint 0.9.0, numpy 2.5.3, scipy 1.18.1
+step (0): 2H(1/32) + 0.2817 in [0.559821596909 +/- 4.83e-13] ; 4H(1/100) + 0.2817 in [0.505706137419 +/- 3.90e-13] ; both < TARGET: True
+round 1: boxes 2340 (excluded so far 128), certified 2189, to split 58, new corner bounds 17928 (365.7 s), cache 17928, inner cells 7309251, elapsed 366 s, max certified box bound [0.5714370960 +/- 3.86e-11]
+round 2: boxes 58 (excluded so far 128), certified 2226, to split 42, new corner bounds 452 (5.1 s), cache 18380, inner cells 7398291, elapsed 371 s, max certified box bound [0.5715235186 +/- 3.77e-11]
+round 3: boxes 42 (excluded so far 128), certified 2243, to split 62, new corner bounds 140 (1.7 s), cache 18520, inner cells 7425181, elapsed 373 s, max certified box bound [0.5715496549 +/- 9.64e-12]
+round 4: boxes 62 (excluded so far 128), certified 2280, to split 50, new corner bounds 330 (3.7 s), cache 18850, inner cells 7488577, elapsed 377 s, max certified box bound [0.5715496549 +/- 9.64e-12]
+round 5: boxes 50 (excluded so far 128), certified 2305, to split 62, new corner bounds 154 (1.7 s), cache 19004, inner cells 7517729, elapsed 378 s, max certified box bound [0.5715669173 +/- 1.11e-11]
+round 6: boxes 62 (excluded so far 128), certified 2340, to split 54, new corner bounds 312 (9.2 s), cache 19316, inner cells 7671643, elapsed 388 s, max certified box bound [0.5715669173 +/- 1.11e-11]
+round 7: boxes 54 (excluded so far 128), certified 2367, to split 66, new corner bounds 174 (6.1 s), cache 19490, inner cells 7771805, elapsed 394 s, max certified box bound [0.5715682996 +/- 2.36e-11]
+round 8: boxes 66 (excluded so far 128), certified 2407, to split 52, new corner bounds 294 (10.2 s), cache 19784, inner cells 7941801, elapsed 404 s, max certified box bound [0.5715682996 +/- 2.36e-11]
+round 9: boxes 52 (excluded so far 128), certified 2433, to split 64, new corner bounds 162 (6.4 s), cache 19946, inner cells 8052393, elapsed 410 s, max certified box bound [0.5715741630 +/- 2.48e-11]
+round 10: boxes 64 (excluded so far 128), certified 2475, to split 44, new corner bounds 284 (11.5 s), cache 20230, inner cells 8248285, elapsed 422 s, max certified box bound [0.5715766293 +/- 2.96e-11]
+round 11: boxes 44 (excluded so far 128), certified 2491, to split 68, new corner bounds 112 (4.9 s), cache 20342, inner cells 8325261, elapsed 427 s, max certified box bound [0.5715770147 +/- 2.50e-11]
+round 12: boxes 68 (excluded so far 128), certified 2529, to split 60, new corner bounds 282 (11.8 s), cache 20624, inner cells 8519037, elapsed 439 s, max certified box bound [0.5715773678 +/- 9.09e-12]
+round 13: boxes 60 (excluded so far 128), certified 2562, to split 66, new corner bounds 190 (7.8 s), cache 20814, inner cells 8649791, elapsed 446 s, max certified box bound [0.5715778707 +/- 1.39e-12]
+round 14: boxes 66 (excluded so far 128), certified 2598, to split 60, new corner bounds 288 (11.7 s), cache 21102, inner cells 8847197, elapsed 458 s, max certified box bound [0.5715780811 +/- 5.73e-12]
+round 15: boxes 60 (excluded so far 128), certified 2630, to split 68, new corner bounds 172 (7.4 s), cache 21274, inner cells 8965015, elapsed 466 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 16: boxes 68 (excluded so far 128), certified 2674, to split 48, new corner bounds 288 (11.8 s), cache 21562, inner cells 9162121, elapsed 477 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 17: boxes 48 (excluded so far 128), certified 2701, to split 52, new corner bounds 144 (6.1 s), cache 21706, inner cells 9260635, elapsed 484 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 18: boxes 52 (excluded so far 128), certified 2737, to split 32, new corner bounds 240 (9.8 s), cache 21946, inner cells 9424603, elapsed 493 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 19: boxes 32 (excluded so far 128), certified 2757, to split 28, new corner bounds 88 (3.7 s), cache 22034, inner cells 9484719, elapsed 497 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 20: boxes 28 (excluded so far 128), certified 2782, to split 6, new corner bounds 138 (6.1 s), cache 22172, inner cells 9579047, elapsed 503 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 21: boxes 6 (excluded so far 128), certified 2787, to split 2, new corner bounds 24 (1.2 s), cache 22196, inner cells 9595469, elapsed 504 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+round 22: boxes 2 (excluded so far 128), certified 2789, to split 0, new corner bounds 6 (0.9 s), cache 22202, inner cells 9599573, elapsed 505 s, max certified box bound [0.5715780996 +/- 1.73e-11]
+CERTIFIED: sup_K F < 0.5715781 (every box bound < TARGET; max box bound [0.5715780996 +/- 1.73e-11]), hence beta_2 <= 0.5715781
+total time 505 s
+
+=== Run 2: python3 -B beta2_upper.py 0.57157802 TOL=1e-9 SW=16384 RE=65536 MINW=1e-7 LOG=full_57157802.log   (same script; finer settings) ===
+beta2_upper.py  TARGET = 0.57157802  args = {'TARGET': '0.57157802', 'PREC': '80', 'NPROC': '4', 'TOL': '1e-9', 'TOL0': '1e-6', 'SW0': '256', 'LOG': 'full_57157802.log', 'SW': '16384', 'RE': '65536', 'RA': '32', 'MINW': '1e-7', 'MAXROUNDS': '200', 'TIMELIM': '7000', 'ONLY': ''}
+python 3.13.18, python-flint 0.9.0, numpy 2.5.3, scipy 1.18.1
+step (0): 2H(1/32) + 0.2817 in [0.559821596909 +/- 4.83e-13] ; 4H(1/100) + 0.2817 in [0.505706137419 +/- 3.90e-13] ; both < TARGET: True
+round 1: boxes 2340 (excluded so far 128), certified 2189, to split 58, new corner bounds 17928 (371.7 s), cache 17928, inner cells 7309251, elapsed 372 s, max certified box bound [0.5714370960 +/- 3.86e-11]
+round 2: boxes 58 (excluded so far 128), certified 2226, to split 42, new corner bounds 452 (5.0 s), cache 18380, inner cells 7398291, elapsed 377 s, max certified box bound [0.5715235186 +/- 3.77e-11]
+round 3: boxes 42 (excluded so far 128), certified 2243, to split 62, new corner bounds 140 (1.6 s), cache 18520, inner cells 7425181, elapsed 379 s, max certified box bound [0.5715496549 +/- 9.64e-12]
+round 4: boxes 62 (excluded so far 128), certified 2280, to split 50, new corner bounds 330 (3.7 s), cache 18850, inner cells 7488577, elapsed 383 s, max certified box bound [0.5715496549 +/- 9.64e-12]
+round 5: boxes 50 (excluded so far 128), certified 2305, to split 62, new corner bounds 154 (1.8 s), cache 19004, inner cells 7517729, elapsed 384 s, max certified box bound [0.5715669173 +/- 1.11e-11]
+round 6: boxes 62 (excluded so far 128), certified 2340, to split 54, new corner bounds 312 (16.9 s), cache 19316, inner cells 7791985, elapsed 401 s, max certified box bound [0.5715669173 +/- 1.11e-11]
+round 7: boxes 54 (excluded so far 128), certified 2367, to split 66, new corner bounds 174 (11.6 s), cache 19490, inner cells 7976941, elapsed 413 s, max certified box bound [0.5715671258 +/- 1.38e-11]
+round 8: boxes 66 (excluded so far 128), certified 2407, to split 52, new corner bounds 294 (19.8 s), cache 19784, inner cells 8293059, elapsed 433 s, max certified box bound [0.5715671258 +/- 1.38e-11]
+round 9: boxes 52 (excluded so far 128), certified 2434, to split 62, new corner bounds 162 (12.8 s), cache 19946, inner cells 8505737, elapsed 445 s, max certified box bound [0.5715779354 +/- 2.95e-11]
+round 10: boxes 62 (excluded so far 128), certified 2474, to split 44, new corner bounds 278 (23.0 s), cache 20224, inner cells 8875185, elapsed 468 s, max certified box bound [0.5715779354 +/- 2.95e-11]
+round 11: boxes 44 (excluded so far 128), certified 2490, to split 68, new corner bounds 112 (9.8 s), cache 20336, inner cells 9023463, elapsed 478 s, max certified box bound [0.5715779354 +/- 2.95e-11]
+round 12: boxes 68 (excluded so far 128), certified 2528, to split 60, new corner bounds 282 (23.0 s), cache 20618, inner cells 9397109, elapsed 501 s, max certified box bound [0.5715779354 +/- 2.95e-11]
+round 13: boxes 60 (excluded so far 128), certified 2563, to split 61, new corner bounds 190 (14.9 s), cache 20808, inner cells 9649281, elapsed 516 s, max certified box bound [0.5715779573 +/- 2.59e-11]
+round 14: boxes 61 (excluded so far 128), certified 2594, to split 60, new corner bounds 252 (20.9 s), cache 21060, inner cells 9982875, elapsed 537 s, max certified box bound [0.5715780005 +/- 3.67e-11]
+round 15: boxes 60 (excluded so far 128), certified 2627, to split 65, new corner bounds 172 (14.5 s), cache 21232, inner cells 10210383, elapsed 551 s, max certified box bound [0.5715780131 +/- 1.20e-11]
+round 16: boxes 65 (excluded so far 128), certified 2668, to split 48, new corner bounds 284 (22.8 s), cache 21516, inner cells 10585957, elapsed 574 s, max certified box bound [0.5715780131 +/- 1.20e-11]
+round 17: boxes 48 (excluded so far 128), certified 2691, to split 64, new corner bounds 148 (12.1 s), cache 21664, inner cells 10781619, elapsed 586 s, max certified box bound [0.5715780131 +/- 1.20e-11]
+round 18: boxes 64 (excluded so far 128), certified 2726, to split 58, new corner bounds 288 (23.0 s), cache 21952, inner cells 11162165, elapsed 609 s, max certified box bound [0.5715780131 +/- 1.20e-11]
+round 19: boxes 58 (excluded so far 128), certified 2759, to split 60, new corner bounds 142 (12.2 s), cache 22094, inner cells 11349889, elapsed 622 s, max certified box bound [0.5715780131 +/- 1.20e-11]
+round 20: boxes 60 (excluded so far 128), certified 2795, to split 48, new corner bounds 268 (22.7 s), cache 22362, inner cells 11703853, elapsed 644 s, max certified box bound [0.5715780196 +/- 2.89e-11]
+round 21: boxes 48 (excluded so far 128), certified 2829, to split 34, new corner bounds 152 (12.1 s), cache 22514, inner cells 11904721, elapsed 656 s, max certified box bound [0.5715780196 +/- 2.89e-11]
+round 22: boxes 34 (excluded so far 128), certified 2858, to split 10, new corner bounds 138 (12.6 s), cache 22652, inner cells 12086931, elapsed 669 s, max certified box bound [0.5715780196 +/- 2.89e-11]
+round 23: boxes 10 (excluded so far 128), certified 2867, to split 2, new corner bounds 50 (4.8 s), cache 22702, inner cells 12152903, elapsed 674 s, max certified box bound [0.5715780198 +/- 1.03e-11]
+round 24: boxes 2 (excluded so far 128), certified 2869, to split 0, new corner bounds 12 (2.5 s), cache 22714, inner cells 12168741, elapsed 676 s, max certified box bound [0.5715780198 +/- 1.03e-11]
+CERTIFIED: sup_K F < 0.57157802 (every box bound < TARGET; max box bound [0.5715780198 +/- 1.03e-11]), hence beta_2 <= 0.57157802
+total time 676 s

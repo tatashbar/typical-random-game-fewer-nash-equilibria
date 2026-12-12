@@ -1,0 +1,5 @@
+c=0.0000 gain/n at s=t=s*: -1.559e-16
+c=0.0500 gain/n at s=t=s*: 2.242e-05
+c=0.1000 gain/n at s=t=s*: 1.110e-04
+c=0.2011 gain/n at s=t=s*: 6.108e-04
+c=0.3000 gain/n at s=t=s*: 1.694e-03

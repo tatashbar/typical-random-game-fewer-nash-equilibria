@@ -1,0 +1,11 @@
+check: E_gamma K = 1.1512199328134691  2[lam q1/2 - ph p + ln Z] + p(ln p - 1) = 0.2816443825095344 (beta 0.2816443825)
+nu*: mean -0.000000  var 0.936464  sd 0.967710  skew -0.0502
+KL(nu*|N(0,1)) per strategy H = 0.00126537 ; total cost for both players 2H = 0.00253073
+support prob under nu*: 0.315916 (p=0.315916); under gamma: 0.315816
+  R=-2: density ratio nu*/gamma = 0.9240, P(in support | R) = 0.0871
+  R=-1: density ratio nu*/gamma = 0.9816, P(in support | R) = 0.1873
+  R=+0: density ratio nu*/gamma = 1.0333, P(in support | R) = 0.3157
+  R=+1: density ratio nu*/gamma = 1.0166, P(in support | R) = 0.4428
+  R=+2: density ratio nu*/gamma = 0.8789, P(in support | R) = 0.5495
+  R=+3: density ratio nu*/gamma = 0.6374, P(in support | R) = 0.6319
+under nu*: mean R of support strategies 0.3578, of unused strategies -0.1652

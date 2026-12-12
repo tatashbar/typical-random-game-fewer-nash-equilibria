@@ -1,0 +1,7 @@
+(A) alpha outside U: (True, 45559) (True, 37285)
+(B) I_c >= [0.003955846282 +/- 4.72e-13] ; r outside W: (True, 66643)
+(J) J<=target outside [U1,U2]: (True, 78) (True, 88)
+strip domain s in [0.45887354 +/- 5.01e-9] [0.54653573 +/- 5.01e-9]  tau in [0.79273499 +/- 3.09e-9] [1.0011437 +/- 3.59e-8]
+(S) 44 strips certified, 4290 boxes, 299 s; M from [0.27975121 +/- 2.56e-9] to [0.27807628 +/- 3.82e-9]
+(R) 435 cells; worst cell bound [0.27955938 +/- 3.62e-9] <= [0.279700 +/- 3e-11]
+CERTIFIED s_cond <= [0.279700 +/- 3e-11]  total time 361.3 s

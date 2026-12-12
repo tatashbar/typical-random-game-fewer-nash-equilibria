@@ -1,0 +1,2 @@
+annealed (check: 0.281644) alpha 0.31591 rate 0.2816443825
+quenched-in-row-sums alpha 0.30907 rate 0.2790861353

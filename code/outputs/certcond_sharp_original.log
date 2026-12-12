@@ -1,0 +1,13 @@
+certcond_sharp.py  args: TARGET=0.279088 AL1=0.282 AL2=0.350 RA=1.48 RB=1.67 U1=0.709 U2=0.891 P=12 DELTA=0.0000003 MUDEN=1024 NA0=34 NR0=19 NPROC=4 PREC=64 LOG=certcond_sharp.log EPSF=0.0000001 IPEN=0.006
+(B) rates: I(r>=1.67) >= [0.0060193711 +/- 5.37e-12], I(r<=1.48) >= [0.0069019049 +/- 1.44e-11] (42 pieces); penalty used 0.006
+tau-tail: e(AL1) = [-3.31571 +/- 7.13e-7] (< 0 needed; de/dalpha < 0 on U)
+sigma domain [[0.45074386 +/- 1.66e-9], [0.55653797 +/- 1.10e-9]]; strips of width 2^-12, mu step 1/1024
+  planning: 350 leaves, 1 splits, 297 pending, 48 s
+planning: 693 cells (47 splits), 44 r-rates, 2113 (strip, mu) pairs, mu*1024 in [-74, 91], 77 s
+(S) 2113 (strip, mu) pairs certified, 312471 boxes, 469 s
+    on all strips used: e^{-lambda} <= [0.78194 +/- 3.53e-6], quadrature tails <= [1.13e-21 +/- 1.31e-24], slopes kap in [[-0.030603 +/- 1.88e-7], 0]
+(A) alpha outside U: 38754 boxes;  (B) r outside W: 25585 boxes;  (J): 136 boxes
+(R) 693 cells (0 re-split), 36 distinct alpha-intervals, 51 distinct r-intervals, 2113 (strip,mu) pairs, 0 s
+    worst cell bound [0.27908785 +/- 2.51e-9] <= [0.27908800 +/- 3e-13] at alpha [0.3080000, 0.3100000], r [1.5759375, 1.5762500], mu = -9/1024, I_j = [1.8683e-5 +/- 7.12e-11]
+    mu values used: 81, from -74/1024 to 91/1024; strips used: 434; smallest cell widths: alpha 1.00e-03, r 3.13e-04
+CERTIFIED s_cond <= [0.27908800 +/- 3e-13]  total time 547.4 s

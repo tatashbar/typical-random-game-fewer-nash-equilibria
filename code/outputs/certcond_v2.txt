@@ -1,0 +1,7 @@
+(I) 43 pieces, min rate >= [0.00395584628247 +/- 1.34e-15] >= 0.0039: True
+(II) (C) al<0.293: (True, 38271)  (C) al>0.339: (True, 33852)  (B): (True, 19901)
+(III) J<=target on [-6,U1], [U2,10]: (True, 96) (True, 95)
+window domain s in [0.4646691995 +/- 3.49e-11] [0.5403606796 +/- 2.31e-11]  tau in [0.8137826195 +/- 3.18e-12] [0.9775252199 +/- 7.68e-12]
+Hessian bounds [8.76235 +/- 2.19e-6] [10.5647 +/- 1.71e-5] [17.1028 +/- 4.24e-5]
+(IV) window part certified: True boxes 257 leaves 129 time 18.9 max leaf bound [0.1402375480 +/- 1.93e-12] vs [0.1402500000 +/- 3e-15]
+CERTIFIED s_cond <= [0.280500 +/- 3e-11]  total time 58.6 s
